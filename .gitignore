@@ -1,0 +1,14 @@
+# Exclude data files (as required)
+data/
+*.csv
+*.db
+
+# Python files
+__pycache__/
+*.pyc
+venv/
+.env
+
+# IDE files
+.vscode/
+.idea/
